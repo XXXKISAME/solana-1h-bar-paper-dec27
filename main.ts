@@ -1,3 +1,4 @@
+// Entry (validated).
 // Deterministic hourly Solana paper-trading bot (agent-fun/bars-replay/v1).
 //
 // Strategy (fixed parameters, no randomness, no clock/env reads):
